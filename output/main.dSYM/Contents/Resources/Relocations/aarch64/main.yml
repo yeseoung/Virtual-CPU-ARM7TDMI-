@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     "/Users/yeseoung/사이드프로젝트/virtual_CPU/output/main"
+relocations:     []
+...
