@@ -76,43 +76,43 @@ CMakeFiles/CPU.dir/cpu.c.o: CMakeFiles/CPU.dir/flags.make
 CMakeFiles/CPU.dir/cpu.c.o: /Users/yeseoung/SideProjects/virtual_CPU/cpu.c
 CMakeFiles/CPU.dir/cpu.c.o: CMakeFiles/CPU.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/yeseoung/SideProjects/virtual_CPU/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/CPU.dir/cpu.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CPU.dir/cpu.c.o -MF CMakeFiles/CPU.dir/cpu.c.o.d -o CMakeFiles/CPU.dir/cpu.c.o -c /Users/yeseoung/SideProjects/virtual_CPU/cpu.c
+	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CPU.dir/cpu.c.o -MF CMakeFiles/CPU.dir/cpu.c.o.d -o CMakeFiles/CPU.dir/cpu.c.o -c /Users/yeseoung/SideProjects/virtual_CPU/cpu.c
 
 CMakeFiles/CPU.dir/cpu.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CPU.dir/cpu.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/yeseoung/SideProjects/virtual_CPU/cpu.c > CMakeFiles/CPU.dir/cpu.c.i
+	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/yeseoung/SideProjects/virtual_CPU/cpu.c > CMakeFiles/CPU.dir/cpu.c.i
 
 CMakeFiles/CPU.dir/cpu.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CPU.dir/cpu.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/yeseoung/SideProjects/virtual_CPU/cpu.c -o CMakeFiles/CPU.dir/cpu.c.s
+	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/yeseoung/SideProjects/virtual_CPU/cpu.c -o CMakeFiles/CPU.dir/cpu.c.s
 
 CMakeFiles/CPU.dir/decoder.c.o: CMakeFiles/CPU.dir/flags.make
 CMakeFiles/CPU.dir/decoder.c.o: /Users/yeseoung/SideProjects/virtual_CPU/decoder.c
 CMakeFiles/CPU.dir/decoder.c.o: CMakeFiles/CPU.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/yeseoung/SideProjects/virtual_CPU/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/CPU.dir/decoder.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CPU.dir/decoder.c.o -MF CMakeFiles/CPU.dir/decoder.c.o.d -o CMakeFiles/CPU.dir/decoder.c.o -c /Users/yeseoung/SideProjects/virtual_CPU/decoder.c
+	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CPU.dir/decoder.c.o -MF CMakeFiles/CPU.dir/decoder.c.o.d -o CMakeFiles/CPU.dir/decoder.c.o -c /Users/yeseoung/SideProjects/virtual_CPU/decoder.c
 
 CMakeFiles/CPU.dir/decoder.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CPU.dir/decoder.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/yeseoung/SideProjects/virtual_CPU/decoder.c > CMakeFiles/CPU.dir/decoder.c.i
+	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/yeseoung/SideProjects/virtual_CPU/decoder.c > CMakeFiles/CPU.dir/decoder.c.i
 
 CMakeFiles/CPU.dir/decoder.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CPU.dir/decoder.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/yeseoung/SideProjects/virtual_CPU/decoder.c -o CMakeFiles/CPU.dir/decoder.c.s
+	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/yeseoung/SideProjects/virtual_CPU/decoder.c -o CMakeFiles/CPU.dir/decoder.c.s
 
 CMakeFiles/CPU.dir/execute.c.o: CMakeFiles/CPU.dir/flags.make
 CMakeFiles/CPU.dir/execute.c.o: /Users/yeseoung/SideProjects/virtual_CPU/execute.c
 CMakeFiles/CPU.dir/execute.c.o: CMakeFiles/CPU.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/yeseoung/SideProjects/virtual_CPU/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/CPU.dir/execute.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CPU.dir/execute.c.o -MF CMakeFiles/CPU.dir/execute.c.o.d -o CMakeFiles/CPU.dir/execute.c.o -c /Users/yeseoung/SideProjects/virtual_CPU/execute.c
+	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CPU.dir/execute.c.o -MF CMakeFiles/CPU.dir/execute.c.o.d -o CMakeFiles/CPU.dir/execute.c.o -c /Users/yeseoung/SideProjects/virtual_CPU/execute.c
 
 CMakeFiles/CPU.dir/execute.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CPU.dir/execute.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/yeseoung/SideProjects/virtual_CPU/execute.c > CMakeFiles/CPU.dir/execute.c.i
+	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/yeseoung/SideProjects/virtual_CPU/execute.c > CMakeFiles/CPU.dir/execute.c.i
 
 CMakeFiles/CPU.dir/execute.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CPU.dir/execute.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/yeseoung/SideProjects/virtual_CPU/execute.c -o CMakeFiles/CPU.dir/execute.c.s
+	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/yeseoung/SideProjects/virtual_CPU/execute.c -o CMakeFiles/CPU.dir/execute.c.s
 
 # Object files for target CPU
 CPU_OBJECTS = \
